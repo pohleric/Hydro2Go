@@ -66,8 +66,8 @@ group's package.
 - `h2g.use("../../Other_package")` works on another unzipped package (relative to
   the notebook, or a full path).
 - Figures are saved with `save="name.png"` in `results/course_figures/`.
-- Observations are black, simulations red; in comparisons the default simulation
-  is grey.
+- In figures, observations are depicted in black, simulations in red; in comparison figures, the default simulation
+  is shown in grey.
 - Acceptance criteria of a parameter set: NSE of total runoff ≥ 0.75, NSE of winter
   runoff > 0.5, MAE of the MODIS snow cover fraction < 25 %, and
   |simulated − observed glacier mass balance| ≤ 2.58 σ (σ: uncertainty of the
