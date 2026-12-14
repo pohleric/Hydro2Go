@@ -30,7 +30,7 @@ slides in `theory/`.
    e.g. `C:\Hydro2Go\<package>` on Windows, `~/Hydro2Go/<package>` on macOS and
    Linux. OneDrive, iCloud or Dropbox folders clash with the many files the model
    writes, and Windows limits the length of file paths. The group package of Day 5
-   goes next to it.
+   will receive its own folder within the main Hydro2Go folder (`~/Hydro2Go/<Day 5 package name>`)
 2. A web browser and, at the first start, internet: the launcher of the package
    downloads the Python runtime of the model (about 185-230 MB), which includes Jupyter
    and matplotlib.
