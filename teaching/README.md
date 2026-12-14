@@ -45,7 +45,7 @@ slides in `theory/`.
    | macOS | double-click `Run-macOS.command` (the first time: right-click > Open) |
    | Linux | `./run-linux.sh` in a terminal |
 
-2. Type **3** ("Open the course notebooks") and press Enter. The notebooks of the
+2. Choose option **3** by typing the number **3** ("Open the course notebooks") and press Enter. The notebooks of the
    package open in the web browser; otherwise open the address
    `http://127.0.0.1:8888/tree` shown in the window.
 3. Open the notebook of the day and run the cells from top to bottom with
