@@ -42,7 +42,7 @@ slides in `theory/`.
    | Computer | Start |
    |---|---|
    | Windows | double-click `Run-Windows.bat` (if SmartScreen warns: "More info", then "Run anyway") |
-   | macOS | double-click `Run-macOS.command` (the first time: right-click > Open) |
+   | macOS | double-click `Run-macOS.command` (the first time: right-click > Open). Security settings might need to be adjusted > System Settings > Privacy & Security > Security > "Allow execution" |
    | Linux | `./run-linux.sh` in a terminal |
 
 2. Type **3** ("Open the course notebooks") and press Enter. The notebooks of the
